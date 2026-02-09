@@ -1,0 +1,359 @@
+<!<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patrick & Rebekah | Invitación</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --cream:#f7f3ee;
+  --dark:#1f1f1f;
+  --taupe:#b29b84;
+  --overlay:rgba(0,0,0,.45);
+  --shadow:0 20px 50px rgba(0,0,0,.18);
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+  font-family:'Montserrat',sans-serif;
+  background:var(--cream);
+  color:var(--dark);
+}
+
+/* HERO */
+.hero{
+  position:relative;
+  height:100vh;
+  background:
+    linear-gradient(var(--overlay),var(--overlay)),
+    url("Carpeta Boda Patrick/Fotos manos.jpg");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+
+.hero-content{
+  animation:fadeUp 1.5s ease forwards;
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:4.8rem;
+  letter-spacing:2px;
+}
+
+.hero .date{
+  margin-top:20px;
+  font-size:1.3rem;
+  letter-spacing:3px;
+  color:#e6d6c6;
+  animation:fadeUp 2.2s ease forwards;
+}
+
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(30px)}
+  to{opacity:1;transform:none}
+}
+
+/* NUEVA SECCIÓN "Our Wedding" */
+.our-wedding{
+  position:relative;
+  margin:80px 0;
+  text-align:center;
+}
+
+.our-wedding img{
+  width:100%;
+  max-height:500px;
+  object-fit:cover;
+  border-radius:20px;
+}
+
+.our-wedding h2{
+  position:absolute;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  font-family:'Playfair Display',serif;
+  font-size:3.5rem;
+  color:white;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+  animation:fadeUp 2s ease forwards;
+}
+
+/* SECCIONES */
+section{
+  max-width:900px;
+  margin:120px auto;
+  padding:0 20px;
+  line-height:1.7;
+  color:#333;
+}
+
+/* TITULO Y VERSO */
+.sermon-title{
+  font-family:'Playfair Display',serif;
+  font-size:2.5rem;
+  text-align:center;
+  margin-bottom:20px;
+  color:var(--dark);
+}
+
+.verse{
+  font-style:italic;
+  text-align:center;
+  margin-bottom:40px;
+  font-size:1.2rem;
+  color:#555;
+}
+
+/* TEXTO BÍBLICO / ARTÍCULO */
+.article{
+  text-align:justify;
+  font-size:1.15rem;
+}
+
+.article p{
+  margin-bottom:20px;
+}
+
+/* IMAGENES DENTRO DEL ARTÍCULO */
+.article img{
+  max-width:45%;
+  margin:15px 20px 15px 0;
+  float:left;
+  border-radius:15px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:28px;
+  box-shadow:var(--shadow);
+  padding:70px;
+  margin-top:90px;
+  text-align:center;
+}
+
+.card h2{
+  font-family:'Playfair Display',serif;
+  font-size:2.4rem;
+  margin-bottom:25px;
+}
+
+.card p{
+  font-size:1.05rem;
+  margin-bottom:8px;
+}
+
+/* RSVP */
+.rsvp{
+  margin-top:40px;
+}
+
+.rsvp a{
+  display:inline-block;
+  padding:18px 60px;
+  background:var(--taupe);
+  color:white;
+  border-radius:50px;
+  text-decoration:none;
+  font-weight:500;
+  box-shadow:var(--shadow);
+  transition:.3s;
+}
+
+.rsvp a:hover{
+  transform:translateY(-4px);
+  background:#9b846d;
+}
+
+/* GALERÍA */
+.gallery{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+  margin-top:120px;
+}
+
+.gallery img{
+  width:100%;
+  height:380px;
+  object-fit:cover;
+  border-radius:22px;
+  opacity:0;
+  transform:translateY(30px);
+  transition:1s ease;
+}
+
+.gallery img.show{
+  opacity:1;
+  transform:none;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  margin:140px 0 80px;
+}
+
+.footer h3{
+  font-family:'Playfair Display',serif;
+  font-size:2.5rem;
+}
+
+.footer span{
+  display:block;
+  margin-top:10px;
+  letter-spacing:3px;
+  color:#777;
+}
+
+/* RESPONSIVE */
+@media(max-width:800px){
+  .hero h1{font-size:3.5rem}
+  .our-wedding h2{font-size:2.5rem}
+  .article img{
+    float:none;
+    display:block;
+    margin:20px auto;
+    max-width:80%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="hero-content">
+    <h1>Patrick & Rebekah</h1>
+    <div class="date">March 28.</div>
+  </div>
+</header>
+
+<!-- SECCIÓN NUESTRA BODA -->
+<section style="max-width:900px;margin:120px auto;padding:0 20px;">
+  <div style="
+    position:relative;
+    overflow:hidden;
+    border-radius:22px;
+    box-shadow:0 20px 50px rgba(0,0,0,.18);
+  ">
+    <img 
+      src="Carpeta Boda Patrick/Nuestra boda.jpg" 
+      alt="Nuestra boda"
+      style="
+        width:100%;
+        height:420px;
+        object-fit:cover;
+        display:block;
+      "
+    >
+
+    <div style="
+      position:absolute;
+      top:50%;
+      left:50%;
+      transform:translate(-50%, -40%);
+      font-family:'Playfair Display', serif;
+      font-style:italic;
+      font-size:2.1rem;
+      letter-spacing:3px;
+      color:white;
+      opacity:0;
+      text-shadow:0 8px 25px rgba(0,0,0,.55);
+      animation:fadeUpWedding 1.6s ease forwards;
+      animation-delay:.6s;
+      pointer-events:none;
+    ">
+      Our Wedding
+    </div>
+  </div>
+</section>
+
+<style>
+@keyframes fadeUpWedding{
+  from{
+    opacity:0;
+    transform:translate(-50%, -30%);
+  }
+  to{
+    opacity:1;
+    transform:translate(-50%, -50%);
+  }
+}
+</style>
+
+<section>
+
+  <!-- SERMON -->
+  <div class="sermon-title">Marriage as a Reflection of the Divine Covenant</div>
+  <div class="verse">"So they are no longer two, but one flesh."(Matthew 19:6)</div>
+
+  <div class="article">
+    <p>Marriage is not, nor should it be conceived as, the exaltation of man or the mere satisfaction of human desires. In a world where the exaltation of man seems to be the priority, Christian marriage rises amidst the ruins of pride and selfishness as a radically different model. It is a temporary sacrament, whose essence reflects the perpetuity of a covenant sustained by the divine faithfulness between God and His people.
+</p>
+    
+    <p>As the prophet Jeremiah depicts in that wonderful illustration, reminding us of the eternal love with which God has loved His people-a love that never departs and transcends mere emotion, anchored in the unchanging love of Jesus Christ.
+</p>
+    
+    <p><img src="Carpeta Boda Patrick/Foto mirando de manos.jpg" alt="Manos de los novios">John Calvin, in his <em>Institutes of the Christian Religion</em>, emphasizes that marriage is an institution ordained by God “to restrain lust and preserve purity, to promote social peace and mutual assistance between spouses.” It is not a romantic ideal in which every human desire is fulfilled; rather, it is a sacred space where two sinners meet to learn, through love, patience, forgiveness, and mutual sacrifice. A place where one learns to die to oneself in order to give oneself fully to the other, thus offering glory to God.</p>
+    
+    <p>And marriage is not only a reflection of the eternal covenant, but also of the character of Christ. In it, one learns to put into practice the mercies that abound in our Lord: love, patience, and forgiveness. The more these virtues are exercised, the more clearly Christ is reflected. Marriage is a tool of sanctification, not because of the act itself, but because of what it entails in uniting two sinners: it leads them to depend on one another for divine grace to be sustained, for perfection is not found in the couple, but in Christ.</p>
+    
+    <p><img src="Carpeta Boda Patrick/Foto puente.jpg" alt="Foto puente">The apostle Paul reminds us that marriage is not simply a refuge of comfort, but a sign that points to a greater reality. Christ’s sacrificial love for His Church was the deepest demonstration of love: He did not seek to escape suffering, but embraced His cross out of love, making the decision to love even unto death. Likewise, in marriage, one does not flee from hardship nor prioritize personal comfort, but chooses to love not in response to reciprocity, but in faithfulness, with total self-giving, reflecting Christ’s eternal love in the everyday.</p>
+    
+    <p>From this perspective, marriage ceases to be a mere temporal contract and becomes a living testimony of grace. Two sinners do not unite to fulfill their selfish expectations, but to train themselves in humility, patience, and mutual obedience. Each difficulty becomes a reminder of the constant need for Christ: “For God so loved the world that He gave His one and only Son” (John 3:16). In this way, the home becomes a sanctuary of daily discipleship, where holiness is not the result of human perfection, but of daily dependence on the Holy Spirit.</p>
+    
+    <p>In conclusion, Christian marriage is, above all, an act of worship and faithfulness. It is a covenant that reflects God’s unwavering love for His people, a domestic ministry in which two sinners learn to die to themselves and live for the glory of Christ. It is not an easy path, nor a journey of self-fulfillment, but it is a path that reveals the beauty of redeeming grace, the transforming power of the Spirit, and a faithfulness that endures beyond the whims of the flesh. Thus, every marriage, though marked by weaknesses and challenges, can become a tangible testimony of God’s eternal love.</p>
+    
+    
+  </div>
+
+  <!-- GALERÍA -->
+  <div class="gallery">
+    <img src="Carpeta Boda Patrick/Foto miradas.jpg" alt="Miradas">
+    <img src="Carpeta Boda Patrick/Foto blanconegro.jpg" alt="Blanco y negro">
+    <img src="Carpeta Boda Patrick/Foto bailando.jpg" alt="Bailando">
+  </div>
+  <!-- CEREMONIA AL FINAL -->
+  <div class="card">
+    <h2>The Ceremony</h2>
+    <p>5500 G Avenue</p>
+    <p>Austin, TX 78751, USA</p>
+
+<!-- BOTÓN GOOGLE MAPS CON ICONO LOCAL -->
+<div class="rsvp" style="margin-top:15px;">
+  <a href="https://maps.app.goo.gl/9G8MGHqTH8LaLSYLA" target="_blank" style="display:flex;align-items:center;justify-content:center;gap:8px;">
+    <img src="Carpeta Boda Patrick/Mapa beis.png" alt="Map Icon" style="width:20px;height:20px;">
+    Google Maps
+  </a>
+</div>
+
+    
+
+  </div>  </section>  <div class="footer">  
+  <h3>Patrick & Rebekah</h3>  
+  <span>March 28</span>  
+</div>  <script>  
+const imgs=document.querySelectorAll('.gallery img');  
+const io=new IntersectionObserver(entries=>{  
+ entries.forEach(e=>{  
+  if(e.isIntersecting){  
+   e.target.classList.add('show');  
+   io.unobserve(e.target);  
+  }  
+ })  
+},{threshold:.3});  
+imgs.forEach(img=>io.observe(img));  
+</script>  </body>  
+</html
